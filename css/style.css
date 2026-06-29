@@ -1,0 +1,500 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   ROOT COLORS
+========================== */
+
+:root{
+
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+
+    --green:#22c55e;
+    --orange:#f59e0b;
+    --red:#ef4444;
+
+    --white:#ffffff;
+    --light:#f8fafc;
+    --gray:#e5e7eb;
+
+    --dark:#1e293b;
+
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--light);
+
+    color:var(--dark);
+
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+
+    background:white;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.navbar-brand{
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.nav-link{
+
+    color:var(--dark);
+
+    font-weight:500;
+
+}
+
+.nav-link:hover{
+
+    color:var(--primary);
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.btn{
+
+    border-radius:40px;
+
+    padding:10px 22px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-2px);
+
+}
+
+.btn-success{
+
+    background:var(--green);
+
+    border:none;
+
+}
+
+.btn-success:hover{
+
+    background:#16a34a;
+
+}
+
+.btn-danger{
+
+    background:var(--red);
+
+    border:none;
+
+}
+
+.btn-warning{
+
+    background:var(--orange);
+
+    border:none;
+
+}
+
+/* ==========================
+   CAROUSEL
+========================== */
+
+.carousel{
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.12);
+
+}
+
+.carousel-img{
+
+    height:450px;
+
+    object-fit:cover;
+
+}
+
+.carousel-caption{
+
+    background:rgba(0,0,0,.45);
+
+    border-radius:15px;
+
+    padding:20px;
+
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+
+}
+
+.food-card{
+
+    height:100%;
+
+}
+
+.food-image{
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+.card-title{
+
+    font-weight:600;
+
+}
+
+.card-text{
+
+    color:#64748b;
+
+}
+
+/* ==========================
+   DETAIL PAGE
+========================== */
+
+.detail-image{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+/* ==========================
+   ADDONS
+========================== */
+
+.addon-card{
+
+    transition:.3s;
+
+}
+
+.addon-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.addon-image{
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+/* ==========================
+   CART
+========================== */
+
+.cart-img{
+
+    height:220px;
+
+    width:100%;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+}
+
+/* ==========================
+   DASHBOARD
+========================== */
+
+.dashboard-card{
+
+    border:none;
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.progress{
+
+    height:10px;
+
+    border-radius:20px;
+
+    background:#dbeafe;
+
+}
+
+.progress-bar{
+
+    background:var(--primary);
+
+}
+
+/* ==========================
+   TABLES
+========================== */
+
+.table{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+.table thead{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* ==========================
+   FORMS
+========================== */
+
+.form-control,
+
+.form-select{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    border:1px solid var(--gray);
+
+}
+
+.form-control:focus,
+
+.form-select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 .2rem rgba(37,99,235,.15);
+
+}
+
+/* ==========================
+   BADGES
+========================== */
+
+.badge-success{
+
+    background:var(--green);
+
+}
+
+.badge-warning{
+
+    background:var(--orange);
+
+}
+
+.badge-danger{
+
+    background:var(--red);
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    margin-top:70px;
+
+    background:white;
+
+    padding:30px;
+
+    box-shadow:0 -5px 15px rgba(0,0,0,.05);
+
+}
+
+/* ==========================
+   UTILITIES
+========================== */
+
+.shadow-custom{
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.rounded-20{
+
+    border-radius:20px;
+
+}
+
+.section-title{
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+    color:var(--dark);
+
+}
+
+.price{
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    font-size:22px;
+
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+img{
+
+    transition:.4s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .carousel-img{
+
+        height:220px;
+
+    }
+
+    .food-image{
+
+        height:190px;
+
+    }
+
+    .detail-image{
+
+        height:280px;
+
+    }
+
+    .addon-image{
+
+        height:180px;
+
+    }
+
+    .cart-img{
+
+        height:180px;
+
+    }
+
+    .section-title{
+
+        font-size:28px;
+
+    }
+
+}

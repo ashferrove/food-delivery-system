@@ -1,0 +1,788 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Food Details | Food Express</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold text-primary"
+href="index.html">
+
+🍔 Food Express
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="navbar">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a class="nav-link"
+href="customer.html">
+
+Home
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link"
+href="cart.html">
+
+<i class="bi bi-cart3"></i>
+
+Cart
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ================= PRODUCT DETAILS ================= -->
+
+<section class="container py-5">
+
+<div class="row g-5">
+
+<!-- Images -->
+
+<div class="col-lg-6">
+
+<div id="foodCarousel"
+class="carousel slide shadow rounded-4 overflow-hidden"
+data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200&q=80"
+class="detail-image w-100"
+alt="Pizza">
+
+</div>
+
+<div class="carousel-item">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200&q=80"
+class="detail-image w-100"
+alt="Pizza">
+
+</div>
+
+<div class="carousel-item">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200&q=80"
+class="detail-image w-100"
+alt="Pizza">
+
+</div>
+
+</div>
+
+<button class="carousel-control-prev"
+type="button"
+data-bs-target="#foodCarousel"
+data-bs-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+</button>
+
+<button class="carousel-control-next"
+type="button"
+data-bs-target="#foodCarousel"
+data-bs-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Details -->
+
+<div class="col-lg-6">
+
+<span class="badge bg-danger mb-3">
+
+🔥 Bestseller
+
+</span>
+
+<h1 class="fw-bold">
+
+Cheese Burst Pizza
+
+</h1>
+
+<div class="d-flex align-items-center mb-3">
+
+<span class="badge bg-success me-3">
+
+⭐ 4.9
+
+</span>
+
+<span class="text-muted">
+
+(2,356 Reviews)
+
+</span>
+
+</div>
+
+<h2 class="text-primary fw-bold mb-3">
+
+₹299
+
+<small class="text-decoration-line-through text-muted fs-5">
+
+₹399
+
+</small>
+
+</h2>
+
+<p class="lead">
+
+Freshly baked hand-tossed pizza loaded with mozzarella,
+Italian herbs, black olives, onions, bell peppers and
+rich tomato sauce.
+
+</p>
+
+<div class="row text-center my-4">
+
+<div class="col-4">
+
+<h5>30 Min</h5>
+
+<small class="text-muted">
+
+Delivery
+
+</small>
+
+</div>
+
+<div class="col-4">
+
+<h5>100%</h5>
+
+<small class="text-muted">
+
+Fresh
+
+</small>
+
+</div>
+
+<div class="col-4">
+
+<h5>Hot</h5>
+
+<small class="text-muted">
+
+Served
+
+</small>
+
+</div>
+
+</div>
+
+<!-- Quantity -->
+
+<div class="d-flex align-items-center mb-4">
+
+<h5 class="me-3 mb-0">
+
+Quantity
+
+</h5>
+
+<button class="btn btn-outline-secondary">
+
+-
+
+</button>
+
+<input type="text"
+class="form-control text-center mx-2"
+value="1"
+style="width:70px;">
+
+<button class="btn btn-outline-secondary">
+
++
+
+</button>
+
+</div>
+
+<div class="d-grid gap-3">
+
+<button class="btn btn-primary btn-lg">
+
+<i class="bi bi-cart-plus"></i>
+
+Add To Cart
+
+</button>
+
+<button class="btn btn-outline-danger btn-lg">
+
+<i class="bi bi-heart"></i>
+
+Add To Wishlist
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= INGREDIENTS ================= -->
+
+<section class="container pb-5">
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<div class="card p-4 h-100">
+
+<h3>
+
+🥗 Ingredients
+
+</h3>
+
+<ul class="mt-3">
+
+<li>Fresh Mozzarella Cheese</li>
+
+<li>Italian Pizza Dough</li>
+
+<li>Tomato Sauce</li>
+
+<li>Black Olives</li>
+
+<li>Capsicum</li>
+
+<li>Sweet Corn</li>
+
+<li>Onions</li>
+
+<li>Italian Herbs</li>
+
+<li>Chilli Flakes</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="card p-4 h-100">
+
+<h3>
+
+📊 Nutrition Facts
+
+</h3>
+
+<table class="table">
+
+<tr>
+
+<td>Calories</td>
+
+<td>560 kcal</td>
+
+</tr>
+
+<tr>
+
+<td>Protein</td>
+
+<td>18 g</td>
+
+</tr>
+
+<tr>
+
+<td>Carbohydrates</td>
+
+<td>65 g</td>
+
+</tr>
+
+<tr>
+
+<td>Fat</td>
+
+<td>22 g</td>
+
+</tr>
+
+<tr>
+
+<td>Fiber</td>
+
+<td>6 g</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= RECOMMENDED ADDONS ================= -->
+
+<section class="container pb-5">
+
+<h2 class="section-title text-center">
+
+Recommended Add-ons
+
+</h2>
+
+<div class="row g-4">
+```
+```html
+        <!-- French Fries -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card addon-card h-100">
+
+                <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=900&q=80"
+                     class="addon-image card-img-top"
+                     alt="French Fries">
+
+                <div class="card-body text-center">
+
+                    <h4>French Fries 🍟</h4>
+
+                    <p class="text-muted">
+                        Crispy golden fries with seasoning.
+                    </p>
+
+                    <h5 class="text-primary">₹99</h5>
+
+                    <button class="btn btn-primary mt-2">
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Coke -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card addon-card h-100">
+
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7?w=900&q=80"
+                     class="addon-image card-img-top"
+                     alt="Drink">
+
+                <div class="card-body text-center">
+
+                    <h4>Cold Drink 🥤</h4>
+
+                    <p class="text-muted">
+
+                        Chilled refreshing soft drink.
+
+                    </p>
+
+                    <h5 class="text-primary">₹49</h5>
+
+                    <button class="btn btn-primary mt-2">
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Wings -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card addon-card h-100">
+
+                <img src="https://images.unsplash.com/photo-1608039755401-742074f0548?w=900&q=80"
+                     class="addon-image card-img-top"
+                     alt="Chicken Wings">
+
+                <div class="card-body text-center">
+
+                    <h4>Chicken Wings 🍗</h4>
+
+                    <p class="text-muted">
+
+                        Hot & crispy spicy wings.
+
+                    </p>
+
+                    <h5 class="text-primary">₹149</h5>
+
+                    <button class="btn btn-primary mt-2">
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="container pb-5">
+
+    <h2 class="section-title text-center">
+
+        Customer Reviews
+
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card p-4 h-100">
+
+                <h5>⭐⭐⭐⭐⭐</h5>
+
+                <p>
+
+                    One of the best pizzas I've ever had.
+                    Fresh ingredients and fast delivery!
+
+                </p>
+
+                <small class="text-muted">
+
+                    — Rahul Sharma
+
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card p-4 h-100">
+
+                <h5>⭐⭐⭐⭐⭐</h5>
+
+                <p>
+
+                    Cheese was amazing.
+                    Highly recommended.
+
+                </p>
+
+                <small class="text-muted">
+
+                    — Priya Nair
+
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card p-4 h-100">
+
+                <h5>⭐⭐⭐⭐☆</h5>
+
+                <p>
+
+                    Delicious pizza with generous toppings.
+                    Will order again.
+
+                </p>
+
+                <small class="text-muted">
+
+                    — Arjun Kumar
+
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SIMILAR FOODS ================= -->
+
+<section class="container pb-5">
+
+    <h2 class="section-title text-center">
+
+        You May Also Like
+
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card food-card">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=80"
+                     class="food-image"
+                     alt="Burger">
+
+                <div class="card-body text-center">
+
+                    <h4>Chicken Burger</h4>
+
+                    <h5 class="price">₹199</h5>
+
+                    <a href="food-details.html"
+                       class="btn btn-primary w-100">
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card food-card">
+
+                <img src="https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?w=900&q=80"
+                     class="food-image"
+                     alt="Biryani">
+
+                <div class="card-body text-center">
+
+                    <h4>Chicken Biryani</h4>
+
+                    <h5 class="price">₹249</h5>
+
+                    <a href="food-details.html"
+                       class="btn btn-primary w-100">
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card food-card">
+
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=900&q=80"
+                     class="food-image"
+                     alt="Fries">
+
+                <div class="card-body text-center">
+
+                    <h4>Loaded Fries</h4>
+
+                    <h5 class="price">₹149</h5>
+
+                    <a href="food-details.html"
+                       class="btn btn-primary w-100">
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="text-center py-4">
+
+    <div class="container">
+
+        <h4 class="text-primary">
+
+            🍔 Food Express
+
+        </h4>
+
+        <p class="text-muted">
+
+            Delivering Happiness, One Meal at a Time.
+
+        </p>
+
+        <hr>
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <p>
+
+                    📞 +91 98765 43210
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <p>
+
+                    📧 support@foodexpress.com
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <p>
+
+                    <i class="bi bi-facebook me-2"></i>
+
+                    <i class="bi bi-instagram me-2"></i>
+
+                    <i class="bi bi-twitter-x"></i>
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <p class="mb-0 mt-3">
+
+            © 2026 Food Express. All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
+```
